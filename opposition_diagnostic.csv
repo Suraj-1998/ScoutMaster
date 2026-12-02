@@ -1,0 +1,6 @@
+comparison,correlation
+opponent strength  vs  defence percentile (unadjusted),0.15283765366725907
+opponent strength  vs  defence percentile (possession-adjusted),0.059662202912455074
+opponent strength  vs  attack percentile (unadjusted),-0.16446966633370663
+opponent strength  vs  attack percentile (possession-adjusted),-0.06836701958400344
+team possession    vs  opponent strength faced,-0.31414990559618505
